@@ -1,7 +1,6 @@
 import { Bird, Cat, Tree } from "@/components/Doodles";
-import LinkCard from "@/components/LinkCard";
+import LinkList from "@/components/LinkList";
 import Profile from "@/components/Profile";
-import { links } from "@/data";
 
 export default function Home() {
   return (
@@ -11,12 +10,8 @@ export default function Home() {
         <Bird className="absolute top-9 right-6 w-12" />
         <Profile />
         <nav aria-label="링크 목록" className="relative mt-20">
-          <Cat className="pointer-events-none absolute -top-14.5 right-3 z-10 w-30" />
-          <ul className="space-y-5">
-            {links.map((link) => (
-              <LinkCard key={link.title} {...link} />
-            ))}
-          </ul>
+          <Cat className="pointer-events-none absolute -top-14.5 left-3 z-10 w-30 -scale-x-100" />
+          <LinkList />
         </nav>
         <Tree className="absolute bottom-0 left-10 w-14" />
       </main>
