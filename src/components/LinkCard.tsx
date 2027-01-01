@@ -6,7 +6,7 @@ export default function LinkCard({ title, url }: Props) {
     <li>
       <a
         href={url}
-        className="flex min-h-14 items-center justify-center rounded-xl border-2 border-ink bg-sign px-5 py-3 text-center text-xl outline-offset-4 outline-ink hover:bg-white focus-visible:outline-3 active:translate-y-0.5"
+        className="flex min-h-14 items-center justify-center rounded-xl border-2 border-ink bg-white px-5 py-3 text-center text-lg font-medium outline-offset-4 outline-ink hover:bg-ink hover:text-white focus-visible:outline-3 active:translate-y-0.5"
       >
         {title}
       </a>

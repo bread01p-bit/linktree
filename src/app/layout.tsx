@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { Jua } from "next/font/google";
+import { Noto_Sans_KR } from "next/font/google";
 import { profile } from "@/data";
 import "./globals.css";
 
-const jua = Jua({ weight: "400", subsets: ["latin"], variable: "--font-jua" });
+const noto = Noto_Sans_KR({ subsets: ["latin"], variable: "--font-noto" });
 
 export const metadata: Metadata = {
   title: `${profile.name} | 링크나무`,
@@ -12,8 +12,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="ko" className={jua.variable}>
-      <body className="bg-sky font-sans text-ink">{children}</body>
+    <html lang="ko" className={noto.variable}>
+      <body className="bg-paper font-sans text-ink">{children}</body>
     </html>
   );
 }
